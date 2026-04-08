@@ -52,6 +52,4 @@ Improved user interface and additional analytics features
 
 Kartikeya Agrawal [24BCE10375]
 Pal Khare [24BCE11214]
-Siddharth Singh [23BCE10209]
-Prashant Bhardwaj [23BCE10426]
 Rudra Oberoi [23BCE11565]
